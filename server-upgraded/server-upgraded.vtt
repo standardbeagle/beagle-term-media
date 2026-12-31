@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:00.154 --> 00:00:01.353
+Updating an app usually
+
+00:00:01.353 --> 00:00:02.864
+means closing what's running.
+
+00:00:03.164 --> 00:00:05.153
+In BeagleTerm, a desktop terminal,
+
+00:00:05.153 --> 00:00:06.557
+I'm upgrading the server
+
+00:00:06.557 --> 00:00:08.253
+behind htop and a long build.
+
+00:00:09.712 --> 00:00:11.857
+A background program called the session
+
+00:00:11.857 --> 00:00:13.397
+server runs these terminals.
+
+00:00:13.397 --> 00:00:15.156
+htop and the build belong to it,
+
+00:00:15.156 --> 00:00:17.356
+so replacing it would normally end them.
+
+00:00:19.285 --> 00:00:20.594
+I'm starting the upgrade
+
+00:00:20.594 --> 00:00:21.903
+from outside the window.
+
+00:00:21.903 --> 00:00:23.158
+Watch both process IDs:
+
+00:00:23.158 --> 00:00:24.522
+the server's will change,
+
+00:00:24.522 --> 00:00:26.267
+and htop's has to stay the same.
+
+00:00:26.806 --> 00:00:27.825
+There's a different
+
+00:00:27.825 --> 00:00:29.005
+server process ID now.
+
+00:00:29.305 --> 00:00:31.236
+That means a new server has taken over.
+
+00:00:31.775 --> 00:00:32.998
+The build's a counter,
+
+00:00:32.998 --> 00:00:34.610
+so a missing step would show.
+
+00:00:34.610 --> 00:00:36.334
+It kept counting without a gap,
+
+00:00:36.334 --> 00:00:38.502
+and htop still has the same process ID.
+
+00:00:39.043 --> 00:00:40.770
+To prove htop isn't frozen,
+
+00:00:40.770 --> 00:00:42.562
+I press F6 for its sort menu
+
+00:00:42.562 --> 00:00:44.353
+and move the selection down.
+
+00:00:44.906 --> 00:00:47.198
+Live upgrades work on Linux and Windows,
+
+00:00:47.198 --> 00:00:49.319
+not on macOS. A command still running
+
+00:00:49.319 --> 00:00:51.439
+at the command bar isn't carried over
+
+00:00:51.439 --> 00:00:53.560
+by default, so BeagleTerm asks first.
+
+00:00:55.676 --> 00:00:56.810
+During a live upgrade,
+
+00:00:56.810 --> 00:00:58.873
+programs in your terminals keep running.
+
+00:00:59.173 --> 00:01:01.022
+The build never missed a step,
+
+00:01:01.022 --> 00:01:02.440
+and htop never noticed.
+
