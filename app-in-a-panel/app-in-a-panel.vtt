@@ -1,0 +1,113 @@
+WEBVTT
+
+00:00:02.512 --> 00:00:03.907
+I type, "Build me a page
+
+00:00:03.907 --> 00:00:05.709
+that splits a restaurant bill."
+
+00:00:06.211 --> 00:00:07.256
+Normally, I'd paste
+
+00:00:07.256 --> 00:00:08.630
+browser errors to Claude.
+
+00:00:08.930 --> 00:00:11.000
+In BeagleTerm, a desktop terminal,
+
+00:00:11.000 --> 00:00:13.436
+pages run beside the terminal, so Claude
+
+00:00:13.436 --> 00:00:15.506
+can click in them and read errors.
+
+00:00:15.995 --> 00:00:17.681
+The page runs on this computer,
+
+00:00:17.681 --> 00:00:18.987
+with 84 dollars and four
+
+00:00:18.987 --> 00:00:20.402
+people filled in. Claude's
+
+00:00:20.402 --> 00:00:22.088
+part is scripted for this film;
+
+00:00:22.088 --> 00:00:23.720
+what BeagleTerm shows is real.
+
+00:00:24.493 --> 00:00:25.773
+That's Claude clicking
+
+00:00:25.773 --> 00:00:26.878
+"Split it," not me.
+
+00:00:27.400 --> 00:00:29.227
+Nothing happens under the button.
+
+00:00:29.801 --> 00:00:32.036
+Claude reads the page's console through
+
+00:00:32.036 --> 00:00:34.157
+BeagleTerm, so I don't open developer
+
+00:00:34.157 --> 00:00:36.163
+tools or copy it. There's the error
+
+00:00:36.163 --> 00:00:38.455
+in the terminal: "count is not defined."
+
+00:00:39.817 --> 00:00:41.707
+The code said "count" where
+
+00:00:41.707 --> 00:00:43.597
+it should've said "people."
+
+00:00:43.597 --> 00:00:46.117
+Claude fixes that, reloads the page,
+
+00:00:46.117 --> 00:00:48.077
+and clicks again: 84 dollars
+
+00:00:48.077 --> 00:00:50.247
+for four people is $21.00 each.
+
+00:00:50.752 --> 00:00:52.507
+Now I notice there's no tip,
+
+00:00:52.507 --> 00:00:53.949
+so I type, "Add a tip."
+
+00:00:53.949 --> 00:00:55.955
+Claude updates the page, reloads
+
+00:00:55.955 --> 00:00:58.024
+it, and three tip buttons appear.
+
+00:00:58.519 --> 00:01:00.892
+To try it myself, I click 20%
+
+00:01:00.892 --> 00:01:03.592
+right in the panel and get $25.20
+
+00:01:03.592 --> 00:01:06.128
+each. It's live, not a picture.
+
+00:01:06.647 --> 00:01:07.993
+Claude built the page,
+
+00:01:07.993 --> 00:01:09.707
+found and fixed its own bug,
+
+00:01:09.707 --> 00:01:10.808
+and added the tip.
+
+00:01:11.108 --> 00:01:12.372
+I didn't switch windows,
+
+00:01:12.372 --> 00:01:13.847
+and I never carried an error
+
+00:01:13.847 --> 00:01:15.269
+from the browser to Claude.
+

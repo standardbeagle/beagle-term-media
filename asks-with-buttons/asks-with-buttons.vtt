@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:03.685
+Here's Claude's release
+
+00:00:03.685 --> 00:00:04.768
+report in BeagleTerm,
+
+00:00:04.768 --> 00:00:05.747
+a desktop terminal,
+
+00:00:05.747 --> 00:00:06.881
+as one long paragraph.
+
+00:00:07.181 --> 00:00:08.525
+Three questions are buried
+
+00:00:08.525 --> 00:00:09.869
+inside it, and I'll answer
+
+00:00:09.869 --> 00:00:11.006
+all three by clicking.
+
+00:00:11.529 --> 00:00:12.656
+Right in the middle,
+
+00:00:12.656 --> 00:00:14.064
+Claude asks three things.
+
+00:00:14.064 --> 00:00:15.416
+Which region goes first?
+
+00:00:15.416 --> 00:00:17.387
+How fast do the rest follow? And do
+
+00:00:17.387 --> 00:00:19.359
+the new retries stay behind a flag?
+
+00:00:20.637 --> 00:00:22.300
+I don't want to miss one, so I
+
+00:00:22.300 --> 00:00:23.742
+type one sentence: "Ask me
+
+00:00:23.742 --> 00:00:25.572
+that so I can click it." Claude's
+
+00:00:25.572 --> 00:00:27.291
+part is scripted for this film;
+
+00:00:27.291 --> 00:00:28.954
+what BeagleTerm shows is real.
+
+00:00:29.451 --> 00:00:31.103
+Claude sends the question,
+
+00:00:31.103 --> 00:00:33.264
+and BeagleTerm shows it as a card:
+
+00:00:33.264 --> 00:00:35.297
+"Which region gets 0.3.0 first?"
+
+00:00:35.297 --> 00:00:37.140
+The reasons sit side by side.
+
+00:00:37.140 --> 00:00:39.427
+EU West, "lowest traffic right now,"
+
+00:00:39.427 --> 00:00:41.588
+is recommended and already picked.
+
+00:00:42.079 --> 00:00:43.845
+I'd rather start where we've got
+
+00:00:43.845 --> 00:00:45.500
+"most users, best monitoring,"
+
+00:00:45.500 --> 00:00:47.486
+so I click US East and press Answer.
+
+00:00:47.486 --> 00:00:49.141
+The terminal shows "You chose:
+
+00:00:49.141 --> 00:00:50.686
+US East" and Claude goes on.
+
+00:00:51.187 --> 00:00:52.793
+The other two share one page.
+
+00:00:52.793 --> 00:00:54.788
+An earlier rollout doubled the error
+
+00:00:54.788 --> 00:00:56.782
+rate, so starting small with retries
+
+00:00:56.782 --> 00:00:58.222
+behind a flag makes sense.
+
+00:00:58.222 --> 00:01:00.216
+I click "Accept all recommendations"
+
+00:01:00.216 --> 00:01:01.989
+and "Send answers" for the plan.
+
+00:01:02.487 --> 00:01:04.318
+The last card's the plan:
+
+00:01:04.318 --> 00:01:05.417
+US East at 10%,
+
+00:01:05.417 --> 00:01:07.908
+a 30-minute error-rate check, 50%,
+
+00:01:07.908 --> 00:01:10.618
+then everyone, retries behind a flag.
+
+00:01:11.117 --> 00:01:13.734
+That's all three choices, so I click
+
+00:01:13.734 --> 00:01:16.497
+Approve to let Claude get 0.3.0 ready.
+
+00:01:17.011 --> 00:01:18.652
+Claude writes the plan,
+
+00:01:18.652 --> 00:01:21.292
+41 tests pass, and the terminal says,
+
+00:01:21.292 --> 00:01:23.361
+"0.3.0 is ready for US East."
+
+00:01:23.361 --> 00:01:25.073
+Releasing stays my call.
+
+00:01:25.373 --> 00:01:27.131
+That's three questions settled:
+
+00:01:27.131 --> 00:01:28.208
+one typed sentence,
+
+00:01:28.208 --> 00:01:29.569
+and clicks for the rest.
+
