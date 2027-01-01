@@ -1,0 +1,122 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:01.871
+Here on my computer, npm test
+
+00:00:01.871 --> 00:00:04.191
+in the shop project passes right away.
+
+00:00:04.491 --> 00:00:06.131
+So why have these same tests been
+
+00:00:06.131 --> 00:00:07.572
+failing over on build-server?
+
+00:00:08.084 --> 00:00:10.009
+The command bar in BeagleTerm,
+
+00:00:10.009 --> 00:00:12.576
+a desktop terminal, has a button showing
+
+00:00:12.576 --> 00:00:14.886
+which machine runs the next command.
+
+00:00:14.886 --> 00:00:16.362
+To switch over, I press
+
+00:00:16.362 --> 00:00:18.479
+Ctrl+Alt+H and pick build-server.
+
+00:00:18.984 --> 00:00:20.296
+I run that same npm test
+
+00:00:20.296 --> 00:00:21.827
+on build-server, and there's
+
+00:00:21.827 --> 00:00:23.631
+the failure right in front of me:
+
+00:00:23.631 --> 00:00:25.107
+findLast is not a function.
+
+00:00:25.601 --> 00:00:27.521
+That looks like a version mismatch,
+
+00:00:27.521 --> 00:00:29.056
+so I'll check both machines.
+
+00:00:29.056 --> 00:00:30.263
+Running node --version
+
+00:00:30.263 --> 00:00:31.689
+on build-server comes back
+
+00:00:31.989 --> 00:00:32.737
+v12.
+
+00:00:33.228 --> 00:00:35.276
+My computer is devbox, so without
+
+00:00:35.276 --> 00:00:37.759
+switching I type @devbox node --version.
+
+00:00:37.759 --> 00:00:39.808
+That's a much newer one, and both
+
+00:00:39.808 --> 00:00:41.794
+answers sit one under the other:
+
+00:00:41.794 --> 00:00:43.221
+only build-server's has
+
+00:00:43.221 --> 00:00:44.587
+a badge with its name.
+
+00:00:45.100 --> 00:00:47.067
+There's the reason: findLast came
+
+00:00:47.067 --> 00:00:48.855
+to Node long after version 12.
+
+00:00:49.375 --> 00:00:51.371
+Before I blame just this one server,
+
+00:00:51.371 --> 00:00:53.201
+I ask the other one with @staging
+
+00:00:53.201 --> 00:00:54.753
+node --version. Sure enough,
+
+00:00:54.753 --> 00:00:56.694
+staging is running the old one too.
+
+00:00:57.215 --> 00:00:59.422
+I switch back home with Ctrl+Alt+1,
+
+00:00:59.422 --> 00:01:01.250
+and pwd shows I'm still in my
+
+00:01:01.250 --> 00:01:03.015
+shop folder. Nothing closed,
+
+00:01:03.015 --> 00:01:04.717
+because every machine keeps
+
+00:01:04.717 --> 00:01:06.798
+its own shell and its own folder.
+
+00:01:07.287 --> 00:01:08.946
+Those tests passed on my computer
+
+00:01:08.946 --> 00:01:10.705
+and failed over there for a reason:
+
+00:01:11.005 --> 00:01:12.369
+build-server and staging
+
+00:01:12.369 --> 00:01:13.562
+were both on Node 12,
+
+00:01:13.562 --> 00:01:15.607
+and I found it from one command bar.
+
