@@ -1,0 +1,116 @@
+WEBVTT
+
+00:00:00.117 --> 00:00:01.801
+At my desk, a build is counting
+
+00:00:01.801 --> 00:00:03.323
+in one terminal and a coding
+
+00:00:03.323 --> 00:00:04.790
+assistant works in another.
+
+00:00:04.790 --> 00:00:05.985
+I'm leaving for lunch,
+
+00:00:06.285 --> 00:00:07.961
+and I'll check on both from my phone.
+
+00:00:09.236 --> 00:00:10.952
+BeagleTerm is a desktop terminal.
+
+00:00:10.952 --> 00:00:12.773
+With phone access turned on, I open
+
+00:00:12.773 --> 00:00:14.385
+the Terminals list on my phone,
+
+00:00:14.385 --> 00:00:16.050
+and both the build and my coding
+
+00:00:16.050 --> 00:00:17.402
+assistant are right there.
+
+00:00:17.906 --> 00:00:18.825
+I open the build,
+
+00:00:18.825 --> 00:00:20.555
+and it's the same live terminal,
+
+00:00:20.555 --> 00:00:22.447
+matching the step count at my desk.
+
+00:00:22.447 --> 00:00:23.852
+It wraps to fit the phone,
+
+00:00:23.852 --> 00:00:25.852
+while the desk window keeps its size.
+
+00:00:26.358 --> 00:00:28.540
+The assistant, scripted for this video,
+
+00:00:28.540 --> 00:00:30.386
+asks its question, and I tap Yes.
+
+00:00:30.386 --> 00:00:32.009
+Normally, a paired phone asks
+
+00:00:32.009 --> 00:00:33.743
+once per terminal before typing
+
+00:00:33.743 --> 00:00:35.198
+into one open at the desk.
+
+00:00:35.711 --> 00:00:37.422
+The assistant picks right back up,
+
+00:00:37.722 --> 00:00:39.256
+and side by side you can see
+
+00:00:39.256 --> 00:00:40.735
+that exact same answer land
+
+00:00:40.735 --> 00:00:42.104
+in the window at my desk.
+
+00:00:42.651 --> 00:00:44.690
+I decide what a phone is allowed to do.
+
+00:00:44.690 --> 00:00:46.781
+A new one can type to coding assistants,
+
+00:00:46.781 --> 00:00:48.506
+while plain shells stay read-only
+
+00:00:48.506 --> 00:00:50.074
+until I turn Full terminal on.
+
+00:00:50.563 --> 00:00:52.544
+A small web host comes with BeagleTerm,
+
+00:00:52.544 --> 00:00:53.510
+reachable only over
+
+00:00:53.510 --> 00:00:54.577
+my Tailscale network,
+
+00:00:54.577 --> 00:00:56.253
+though my computer must be awake.
+
+00:00:56.253 --> 00:00:57.828
+I scan a pairing code and allow
+
+00:00:57.828 --> 00:00:59.403
+the phone on my computer, once.
+
+00:00:59.919 --> 00:01:01.526
+I get to take my lunch break while
+
+00:01:01.526 --> 00:01:02.896
+the build keeps counting, and
+
+00:01:03.196 --> 00:01:04.717
+the answer I tapped on my phone
+
+00:01:04.717 --> 00:01:06.091
+is already there at my desk.
+
