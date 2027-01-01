@@ -1,0 +1,113 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:04.562
+"Is the new search really faster?"
+
+00:00:04.562 --> 00:00:06.625
+In BeagleTerm, a desktop terminal,
+
+00:00:06.625 --> 00:00:08.505
+I asked about searching a list.
+
+00:00:08.505 --> 00:00:10.446
+Claude said "it is much faster."
+
+00:00:10.746 --> 00:00:11.609
+There's no number.
+
+00:00:12.889 --> 00:00:15.008
+Claude's part is scripted for this film;
+
+00:00:15.008 --> 00:00:16.756
+the measuring and what BeagleTerm
+
+00:00:16.756 --> 00:00:18.346
+shows are real. I'd rather see
+
+00:00:18.346 --> 00:00:19.988
+numbers than take Claude's word
+
+00:00:19.988 --> 00:00:22.054
+for it, so I type two words: "Show me."
+
+00:00:22.569 --> 00:00:24.208
+Claude prints a row per size,
+
+00:00:24.208 --> 00:00:26.413
+sending its measurements to BeagleTerm,
+
+00:00:26.413 --> 00:00:27.544
+which draws a chart.
+
+00:00:27.544 --> 00:00:28.674
+I want both visible,
+
+00:00:28.674 --> 00:00:30.540
+so I move it beside the terminal.
+
+00:00:30.540 --> 00:00:31.444
+Lower is faster.
+
+00:00:34.271 --> 00:00:36.365
+The new search is slower than the old
+
+00:00:36.365 --> 00:00:38.459
+search at every size, more than twice
+
+00:00:38.459 --> 00:00:40.440
+as slow at thirty thousand entries.
+
+00:00:40.740 --> 00:00:42.504
+Claude writes, "I was wrong."
+
+00:00:42.504 --> 00:00:43.841
+The index gets rebuilt
+
+00:00:43.841 --> 00:00:44.936
+for every request.
+
+00:00:45.873 --> 00:00:47.433
+A card shows Claude's plan:
+
+00:00:47.433 --> 00:00:48.647
+build the index once,
+
+00:00:48.647 --> 00:00:50.207
+keep it, and measure again.
+
+00:00:50.207 --> 00:00:52.287
+That last step's what I want to see,
+
+00:00:52.287 --> 00:00:53.385
+so I press Approve,
+
+00:00:53.385 --> 00:00:55.003
+and Claude makes the change.
+
+00:00:57.438 --> 00:00:59.052
+At thirty thousand entries,
+
+00:00:59.052 --> 00:01:00.547
+the old search takes over
+
+00:01:00.547 --> 00:01:02.101
+five hundred microseconds;
+
+00:01:02.101 --> 00:01:03.536
+the repaired new search,
+
+00:01:03.536 --> 00:01:05.508
+the kept index, takes under five.
+
+00:01:05.508 --> 00:01:06.883
+There's its chart line:
+
+00:01:06.883 --> 00:01:08.019
+it hugs the bottom.
+
+00:01:08.366 --> 00:01:10.465
+BeagleTerm put real numbers in view,
+
+00:01:10.465 --> 00:01:12.155
+so I'll type "Show me" again.
+
