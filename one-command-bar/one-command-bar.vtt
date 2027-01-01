@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:00.101 --> 00:00:02.321
+A server takes over your terminal,
+
+00:00:02.321 --> 00:00:03.888
+so another command means
+
+00:00:03.888 --> 00:00:05.651
+a second window. I'll start
+
+00:00:05.651 --> 00:00:07.675
+node server.js and keep typing.
+
+00:00:08.204 --> 00:00:10.172
+In BeagleTerm, a desktop terminal,
+
+00:00:10.172 --> 00:00:12.314
+the orders API runs in its own block,
+
+00:00:12.314 --> 00:00:14.629
+and the command bar below is still free.
+
+00:00:15.144 --> 00:00:17.232
+Is it alive? I curl orders on port
+
+00:00:17.232 --> 00:00:18.952
+3000 and get a five hundred,
+
+00:00:18.952 --> 00:00:20.303
+internal server error.
+
+00:00:20.824 --> 00:00:23.171
+Right above it, the server's own log
+
+00:00:23.171 --> 00:00:25.453
+says why: it can't open orders.json
+
+00:00:25.453 --> 00:00:27.214
+because the file's missing.
+
+00:00:28.507 --> 00:00:29.887
+It's just a missing file,
+
+00:00:29.887 --> 00:00:32.041
+so I'll write it with one echo command.
+
+00:00:32.536 --> 00:00:34.143
+Now I'll curl orders again.
+
+00:00:34.443 --> 00:00:36.274
+Order 1042 comes back,
+
+00:00:36.274 --> 00:00:39.602
+and the server's log adds a two hundred.
+
+00:00:40.899 --> 00:00:43.166
+I want a build too, so npm run
+
+00:00:43.166 --> 00:00:45.432
+build starts in its own block.
+
+00:00:45.432 --> 00:00:47.850
+While it compiles, I curl again,
+
+00:00:47.850 --> 00:00:49.588
+and there's order 1042.
+
+00:00:50.106 --> 00:00:51.427
+From the console's menu,
+
+00:00:51.427 --> 00:00:52.913
+I pick Show live rows only,
+
+00:00:52.913 --> 00:00:54.619
+leaving the server with its log
+
+00:00:54.619 --> 00:00:56.160
+and the build still running.
+
+00:00:56.160 --> 00:00:57.866
+I never opened a second window.
+
